@@ -16,7 +16,8 @@
   "type": "commonjs",
   "main": "app.js",
   "scripts": {
-    "test": "node start"
+    "test": "node start",
+    "start": "node start"
   },
   "dependencies": {
     "express": "^5.1.0",
